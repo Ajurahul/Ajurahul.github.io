@@ -6,14 +6,16 @@ import { Chip, Section } from '../components/ui'
 
 export default function Projects() {
   const [filter, setFilter] = useState<Category | 'All'>('All')
-  const shown = filter === 'All' ? projects : projects.filter((p) => p.categories.includes(filter))
+  const featuredOrder = ['logiq', 'codespyder', 'spydersense', 'selfcare-split', 'prospect']
+  const orderedProjects = [...projects].sort((a, b) => featuredOrder.indexOf(a.id) - featuredOrder.indexOf(b.id))
+  const shown = filter === 'All' ? orderedProjects : orderedProjects.filter((p) => p.categories.includes(filter))
   const wideFirst = shown.length % 2 === 1 && shown.length > 1
 
   return (
     <Section
       id="projects"
       title="Projects"
-      lede="Production systems for Sky UK and Sky Italy, and internal platforms for AI-assisted engineering. Open a project for the problem, approach and my contribution."
+      lede="Backend engineering for Sky UK and Sky Italy, alongside internal platforms for AI-assisted engineering. Open a project for the problem, approach and my contribution."
     >
       <div role="group" aria-label="Filter projects by category" className="flex flex-wrap gap-2">
         {(['All', ...categories] as const).map((c) => (

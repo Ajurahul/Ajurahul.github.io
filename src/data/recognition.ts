@@ -18,10 +18,10 @@ export const awards: Award[] = [
 
 export const certifications: CertGroup[] = [
   {
-    title: 'Infosys certifications',
+    title: 'Completed certifications',
     items: [
-      'Java SE8 Developer',
-      'Application Security Specialist',
+      'Oracle Certified Java SE 8 Developer',
+      'Infosys Certified Application Security Specialist',
       'Security Testing Professional',
       'Open Chain Practitioner',
       'Global Agile Developer',
@@ -39,5 +39,9 @@ export const certifications: CertGroup[] = [
       'Python Intermediate',
       'React workshops',
     ],
+  },
+  {
+    title: 'In progress / planned',
+    items: ['Preparing for Microsoft Azure AI-900'],
   },
 ]

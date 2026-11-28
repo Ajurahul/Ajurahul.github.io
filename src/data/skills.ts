@@ -1,10 +1,10 @@
 import type { SkillGroup } from './types'
 
 export const skills: SkillGroup[] = [
-  { title: 'Languages', items: ['Java', 'Python', 'JavaScript', 'SQL'] },
+  { title: 'Languages', items: ['Java (8, 11+, 21)', 'Python', 'JavaScript', 'TypeScript', 'SQL'] },
   {
     title: 'Backend',
-    items: ['Java 21', 'Spring Boot', 'Spring MVC', 'REST APIs', 'Microservices', 'Domain-Driven Design', 'FastAPI'],
+    items: ['Spring Boot', 'Spring MVC', 'Spring Data', 'Hibernate / JPA', 'REST APIs', 'Microservices', 'FastAPI'],
   },
   {
     title: 'AI & Intelligent Systems',
@@ -19,12 +19,12 @@ export const skills: SkillGroup[] = [
   },
   {
     title: 'Testing',
-    items: ['JUnit 5', 'Mockito', 'WireMock', 'Tavern', 'Selenium', 'Integration Testing'],
+    items: ['JUnit 5', 'Mockito', 'AssertJ', 'WireMock', 'Tavern', 'Selenium', 'Unit, integration and API testing'],
   },
   { title: 'Databases & Search', items: ['Oracle', 'DB2', 'MySQL', 'OpenSearch', 'Liquibase'] },
   { title: 'Frontend', items: ['React', 'Next.js', 'Angular', 'HTML', 'CSS', 'JavaScript', 'JSP', 'jQuery'] },
   {
     title: 'Observability & Security',
-    items: ['Datadog', 'Application Security', 'FOSS Vulnerability Remediation', 'Fortify', 'Nexus', 'SonarQube'],
+    items: ['Datadog', 'Application Security', 'FOSS Vulnerability Remediation', 'Fortify', 'Nexus', 'AWS logs and alarms'],
   },
 ]

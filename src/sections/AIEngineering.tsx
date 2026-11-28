@@ -4,7 +4,7 @@ import { projects } from '../data/projects'
 import ArchitectureDiagram from '../components/ArchitectureDiagram'
 import { Chip, Section } from '../components/ui'
 
-const ids = ['codespyder', 'spydersense', 'logiq']
+const ids = ['logiq', 'codespyder', 'spydersense']
 const items = ids.map((id) => projects.find((p) => p.id === id)!)
 
 export default function AIEngineering() {

@@ -35,7 +35,7 @@ export default function Achievements() {
         ))}
       </dl>
 
-      <h3 className="mt-14 text-lg font-semibold">Certifications and learning</h3>
+      <h3 className="mt-14 text-lg font-semibold">Certifications, training and preparation</h3>
       <div className="mt-4">
         <ChipRows groups={certifications} label="Certifications and training" />
       </div>

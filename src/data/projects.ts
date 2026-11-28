@@ -19,7 +19,7 @@ export const projects: Project[] = [
       'Built the FastAPI backend as DatadogTraceService, LogFetcher, LogAnalyzer and HTMLFormatter components.',
       'Implemented asynchronous background processing for long-running investigations and SSE for real-time progress.',
       'Built the React / Next.js frontend integration and the Business Incident Analyzer capabilities.',
-      'Integrated AI agent workflows with Google ADK and LLM services through CopilotService (GPT-4.1, followed by Claude Sonnet iterations).',
+      'Integrated Google ADK agent workflows and LLM services through CopilotService for AI-assisted incident investigation.',
       'Deployed the core platform to an internal test environment.',
     ],
     stack: ['Python', 'FastAPI', 'React', 'Next.js', 'Datadog APIs', 'Google ADK', 'LLM integration', 'SSE'],
@@ -53,7 +53,7 @@ export const projects: Project[] = [
           label: 'Intelligence',
           nodes: [
             { id: 'bia', label: 'Business Incident Analyzer', detail: 'Incident analysis capabilities built on top of the log and trace analysis.' },
-            { id: 'copilot', label: 'CopilotService', detail: 'Connects Google ADK agent workflows to LLM services (GPT-4.1, followed by Claude Sonnet iterations).' },
+            { id: 'copilot', label: 'CopilotService', detail: 'Connects Google ADK agent workflows to LLM services for AI-assisted incident investigation.' },
           ],
         },
         {
@@ -176,7 +176,7 @@ export const projects: Project[] = [
       'Split the monolith by domain, extract shared logic into reusable private APIs, move authentication and critical flows into standalone services and automate infrastructure with Terraform.',
     contributions: [
       'Contributed to decomposing the monolith into domain-driven microservices and modernized legacy Java codebases.',
-      'Designed and implemented private APIs for reusable components, reducing duplicated implementation.',
+      'Developed reusable private APIs for shared components.',
       'Migrated authentication logic and critical business flows into standalone services.',
       'Automated infrastructure provisioning with Terraform and supported deployments across multiple environments.',
       'Strengthened automated testing with JUnit 5, Tavern and WireMock; supported reliable CI/CD deployments.',
