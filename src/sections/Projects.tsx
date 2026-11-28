@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { additionalSkyWork, categories, projects, smallBuilds } from '../data/projects'
 import type { Category } from '../data/types'
 import { Chip, Section } from '../components/ui'
+import ProjectVisual from '../components/ProjectVisual'
 
 export default function Projects() {
   const [filter, setFilter] = useState<Category | 'All'>('All')
@@ -42,6 +43,7 @@ export default function Projects() {
               href={`#/projects/${p.id}`}
               className="group flex h-full flex-col rounded-xl border border-line bg-surface p-6 transition-colors hover:border-muted"
             >
+              <ProjectVisual projectId={p.id} />
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <h3 className="text-xl font-semibold tracking-tight">{p.name}</h3>

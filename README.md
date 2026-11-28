@@ -23,7 +23,7 @@ All content lives in `src/data/` (the UI never hard-codes it):
 | `recognition.ts` | awards and certifications |
 
 To update the resume, replace `public/resume/Aju_K_Resume.pdf` (keep the file name).
-Photos are in `public/images/` (`avatar.webp` in the hero, `portrait.webp` in About, `og-image.png` for link previews).
+Photos are in `public/images/` (`portrait.webp` is used in the hero and About, `og-image.png` for link previews). Project cards use accessible, code-drawn workflow illustrations. The browser tab icon is `public/favicon.svg`.
 
 ## Deploying to GitHub Pages
 1. Replace the contents of the `Ajurahul.github.io` repository with this project (keep the `.git` folder), then push to `main`.

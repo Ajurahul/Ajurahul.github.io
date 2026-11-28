@@ -71,7 +71,7 @@ export default function Hero() {
         <div className="min-w-0">
           <div className="hero-in flex items-center gap-3" style={delay(0)}>
             <img
-              src={asset('images/avatar.webp')}
+              src={asset('images/portrait.webp')}
               alt="Portrait of Aju K"
               width={48}
               height={48}
