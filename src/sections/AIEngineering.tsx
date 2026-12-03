@@ -3,6 +3,7 @@ import { ChevronRight } from 'lucide-react'
 import { projects } from '../data/projects'
 import ArchitectureDiagram from '../components/ArchitectureDiagram'
 import { Chip, Section } from '../components/ui'
+import { projectHref } from '../lib/routes'
 
 const ids = ['logiq', 'codespyder', 'spydersense']
 const items = ids.map((id) => projects.find((p) => p.id === id)!)
@@ -51,7 +52,7 @@ export default function AIEngineering() {
             <ArchitectureDiagram key={active.id} diagram={active.diagram} />
           </div>
         )}
-        <a href={`#/projects/${active.id}`} className="mt-5 inline-block text-sm font-medium text-accent">
+        <a href={projectHref(active.id)} className="mt-5 inline-block text-sm font-medium text-accent">
           Read the {active.name} case study
         </a>
       </div>

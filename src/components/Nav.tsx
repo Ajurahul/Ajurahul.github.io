@@ -3,6 +3,7 @@ import { Download, Menu, Moon, Sun, X } from 'lucide-react'
 import { profile } from '../data/profile'
 import { asset } from '../lib/asset'
 import { btnClass } from './ui'
+import { sectionHref } from '../lib/routes'
 
 export const navItems = [
   { id: 'home', label: 'Home' },
@@ -30,13 +31,13 @@ export default function Nav({ active, dark, onToggleTheme }: NavProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-ink/85 backdrop-blur">
       <nav aria-label="Primary" className="mx-auto flex h-14 max-w-page items-center justify-between px-5 sm:px-8">
-        <a href="#home" className="font-semibold tracking-tight" aria-label="Aju K, back to top">
+        <a href={sectionHref('home')} className="font-semibold tracking-tight" aria-label="Aju K, back to top">
           Aju K
         </a>
         <ul className="hidden items-center gap-1 lg:flex">
           {navItems.map((n) => (
             <li key={n.id}>
-              <a href={`#${n.id}`} className={linkClass(n.id)} aria-current={active === n.id ? 'true' : undefined}>
+              <a href={sectionHref(n.id)} className={linkClass(n.id)} aria-current={active === n.id ? 'true' : undefined}>
                 {n.label}
               </a>
             </li>
@@ -76,7 +77,7 @@ export default function Nav({ active, dark, onToggleTheme }: NavProps) {
           <ul className="mx-auto flex max-w-page flex-col px-5 py-3 sm:px-8">
             {navItems.map((n) => (
               <li key={n.id}>
-                <a href={`#${n.id}`} onClick={() => setOpen(false)} className={`${linkClass(n.id)} block py-3`}>
+                <a href={sectionHref(n.id)} onClick={() => setOpen(false)} className={`${linkClass(n.id)} block py-3`}>
                   {n.label}
                 </a>
               </li>

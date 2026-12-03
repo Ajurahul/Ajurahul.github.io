@@ -4,6 +4,7 @@ import { experience } from '../data/experience'
 import { careerSpans } from '../lib/career'
 import { Chip, Section } from '../components/ui'
 import type { ExperienceEntry } from '../data/types'
+import { projectHref } from '../lib/routes'
 
 function Entry({ entry, defaultOpen }: { entry: ExperienceEntry; defaultOpen: boolean }) {
   const [open, setOpen] = useState(defaultOpen)
@@ -62,7 +63,7 @@ function Entry({ entry, defaultOpen }: { entry: ExperienceEntry; defaultOpen: bo
                   </div>
                 )}
                 {d.projectId && (
-                  <a href={`#/projects/${d.projectId}`} className="mt-3 inline-block text-sm font-medium text-accent">
+                  <a href={projectHref(d.projectId)} className="mt-3 inline-block text-sm font-medium text-accent">
                     Read the case study
                   </a>
                 )}
@@ -95,8 +96,8 @@ export default function Experience() {
         </div>
       </div>
       <ol className="relative space-y-8 before:absolute before:bottom-0 before:left-[5px] before:top-3 before:w-px before:bg-line">
-        {experience.map((e, i) => (
-          <Entry key={e.company} entry={e} defaultOpen={i === 0} />
+        {experience.map((e) => (
+          <Entry key={e.company} entry={e} defaultOpen />
         ))}
       </ol>
     </Section>

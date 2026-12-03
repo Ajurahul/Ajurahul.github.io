@@ -1,7 +1,11 @@
-import { useCallback, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 
 export function useTheme() {
-  const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'))
+  // Server and first client render both assume dark (the site default), then sync with the real class.
+  const [dark, setDark] = useState(true)
+  useEffect(() => {
+    setDark(document.documentElement.classList.contains('dark'))
+  }, [])
 
   const toggle = useCallback(() => {
     const next = !document.documentElement.classList.contains('dark')

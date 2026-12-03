@@ -1,14 +1,15 @@
 {
   "name": "ajurahul-portfolio",
   "private": true,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "build": "tsc --noEmit && vite build && vite build --ssr src/entry-server.tsx --outDir dist-server && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "ats-check": "node scripts/ats-check.mjs"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.2.8",

@@ -4,6 +4,7 @@ import { additionalSkyWork, categories, projects, smallBuilds } from '../data/pr
 import type { Category } from '../data/types'
 import { Chip, Section } from '../components/ui'
 import ProjectVisual from '../components/ProjectVisual'
+import { projectHref } from '../lib/routes'
 
 export default function Projects() {
   const [filter, setFilter] = useState<Category | 'All'>('All')
@@ -40,7 +41,7 @@ export default function Projects() {
         {shown.map((p, i) => (
           <li key={p.id} className={wideFirst && i === 0 ? 'md:col-span-2' : ''}>
             <a
-              href={`#/projects/${p.id}`}
+              href={projectHref(p.id)}
               className="group flex h-full flex-col rounded-xl border border-line bg-surface p-6 transition-colors hover:border-muted"
             >
               <ProjectVisual projectId={p.id} />

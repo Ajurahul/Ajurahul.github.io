@@ -3,7 +3,7 @@ import { asset } from '../lib/asset'
 import { Section } from '../components/ui'
 
 export default function About() {
-  const rows = [...profile.facts, { label: 'Education', value: profile.education }]
+  const rows = profile.facts
   return (
     <Section id="about" title="About">
       <div className="grid gap-10 md:grid-cols-[280px_1fr] md:gap-14">
@@ -29,6 +29,8 @@ export default function About() {
               </div>
             ))}
           </dl>
+          <h3 className="mt-10 text-lg font-semibold">Education</h3>
+          <p className="mt-2 max-w-[68ch] text-fg/90">{profile.education}</p>
         </div>
       </div>
     </Section>

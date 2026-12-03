@@ -3,6 +3,7 @@ import { projects } from '../data/projects'
 import type { Project } from '../data/types'
 import ArchitectureDiagram from './ArchitectureDiagram'
 import { Chip } from './ui'
+import { projectHref, sectionHref } from '../lib/routes'
 
 function Block({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -18,7 +19,7 @@ export default function ProjectPage({ project }: { project: Project }) {
   const next = projects[(index + 1) % projects.length]
   return (
     <article className="mx-auto max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
-      <a href="#projects" className="inline-flex items-center gap-2 text-sm text-muted hover:text-fg">
+      <a href={sectionHref('projects')} className="inline-flex items-center gap-2 text-sm text-muted hover:text-fg">
         <ArrowLeft aria-hidden className="size-4" />
         All projects
       </a>
@@ -68,7 +69,7 @@ export default function ProjectPage({ project }: { project: Project }) {
       </Block>
 
       <nav aria-label="Next project" className="mt-14 border-t border-line pt-6">
-        <a href={`#/projects/${next.id}`} className="inline-flex items-center gap-2 font-medium text-accent">
+        <a href={projectHref(next.id)} className="inline-flex items-center gap-2 font-medium text-accent">
           Next project: {next.name}
           <ArrowRight aria-hidden className="size-4" />
         </a>

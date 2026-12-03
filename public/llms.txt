@@ -1,0 +1,17 @@
+# Aju K
+
+> Senior Backend Software Engineer in Chennai, India. 5+ years building Java 21 and Spring Boot microservices on AWS for Sky UK and Sky Italy (Comcast), plus internal AI engineering tools in Python (Google ADK, OpenSearch hybrid search).
+
+## Pages
+- [Portfolio](https://ajurahul.github.io/): experience, projects, skills, certifications, contact
+- [Resume (PDF)](https://ajurahul.github.io/resume/Aju_K_Resume.pdf): single-column, text-based resume
+- [LogIQ](https://ajurahul.github.io/projects/logiq/): Datadog incident analysis with Google ADK
+- [SpyderSense](https://ajurahul.github.io/projects/spydersense/): hybrid-search code intelligence for AI agents
+- [CodeSpyder](https://ajurahul.github.io/projects/codespyder/): static analysis and release intelligence
+- [Selfcare Split](https://ajurahul.github.io/projects/selfcare-split/): monolith to domain-driven microservices
+- [Prospect](https://ajurahul.github.io/projects/prospect/): Sky UK seller and customer onboarding
+
+## Contact
+- Email: ajurahul02@gmail.com
+- GitHub: https://github.com/Ajurahul
+- LinkedIn: https://www.linkedin.com/in/aju-k-ab07b9193

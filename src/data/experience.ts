@@ -9,10 +9,10 @@ export const experience: ExperienceEntry[] = [
     summary:
       'Backend engineering within the Sky telecom ecosystem: Java 21 / Spring Boot services, cloud infrastructure automation and AI-assisted engineering tools across Sky UK and Sky Italy initiatives.',
     highlights: [
-      'Java 21 and Spring Boot services, including migration of legacy Java 8/11 components',
-      'Monolith decomposition into domain-driven microservices for Sky Italy',
-      'Terraform, AWS CodePipeline and Jenkins CI/CD, with JUnit 5, WireMock and Tavern testing',
-      'Production troubleshooting with AWS logs and alarms, and internal AI engineering tools',
+      'Migrated legacy Java 8/11 components to Java 21 and built Spring Boot services for Sky UK and Sky Italy',
+      'Contributed to decomposing a monolithic selfcare application into domain-driven microservices for Sky Italy',
+      'Automated infrastructure with Terraform, delivered through AWS CodePipeline and Jenkins CI/CD, and tested with JUnit 5, WireMock and Tavern',
+      'Resolved production issues using AWS logs and alarms, and built internal AI engineering tools in Python',
     ],
     details: [
       {
@@ -62,10 +62,10 @@ export const experience: ExperienceEntry[] = [
     summary:
       'Java and Spring Boot backend development, application security remediation and legacy modernization, with automation to reduce manual engineering effort.',
     highlights: [
-      'Backend development and maintenance with Liquibase-managed database migrations',
-      'FOSS and penetration-test vulnerability remediation using Nexus, Fortify and TRM findings',
-      'Java 7 to Java 8 migration with JUnit and Mockito test coverage',
-      'Automated FOSS upgrades and a Jenkins deployment verification system',
+      'Developed and maintained backend components with Liquibase-managed database migrations',
+      'Remediated FOSS and penetration-test vulnerabilities using Nexus, Fortify and TRM findings',
+      'Migrated Java 7 applications to Java 8 with JUnit and Mockito test coverage',
+      'Automated FOSS upgrades and built a Jenkins deployment verification system',
     ],
     details: [
       {

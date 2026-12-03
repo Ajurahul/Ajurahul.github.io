@@ -15,7 +15,7 @@ export default function Contact() {
     <Section id="contact" title="Contact">
       <div className="border-t border-line pt-10">
         <p className="max-w-2xl text-2xl font-medium leading-snug sm:text-3xl">
-          Hiring for a backend or AI engineering role? Let’s talk.
+          Hiring for a senior backend or AI engineering role? Let’s talk.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <ButtonLink href={`mailto:${profile.email}`} variant="primary">

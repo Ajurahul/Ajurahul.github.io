@@ -4,6 +4,7 @@ import { profile } from '../data/profile'
 import { skills } from '../data/skills'
 import { asset } from '../lib/asset'
 import { ButtonLink, Chip } from '../components/ui'
+import { sectionHref } from '../lib/routes'
 
 const tabs = ['Backend', 'AI & Intelligent Systems', 'Cloud & DevOps'] as const
 
@@ -81,6 +82,7 @@ export default function Hero() {
           </div>
           <h1 className="hero-in mt-6 text-5xl font-semibold tracking-tight sm:text-6xl" style={delay(1)}>
             Hi, I’m {profile.name}.
+            <span className="sr-only"> {profile.headline} specializing in Java, Spring Boot and microservices.</span>
           </h1>
           <p className="hero-in mt-4 max-w-xl text-2xl font-medium leading-snug text-fg/90" style={delay(2)}>
             {profile.tagline}
@@ -89,7 +91,7 @@ export default function Hero() {
             {profile.intro}
           </p>
           <div className="hero-in mt-8 flex flex-wrap gap-3" style={delay(4)}>
-            <ButtonLink href="#projects" variant="primary">
+            <ButtonLink href={sectionHref('projects')} variant="primary">
               Explore my work
               <ArrowRight aria-hidden className="size-4" />
             </ButtonLink>
@@ -97,7 +99,7 @@ export default function Hero() {
               <Download aria-hidden className="size-4" />
               Download resume
             </ButtonLink>
-            <ButtonLink href="#contact">
+            <ButtonLink href={sectionHref('contact')}>
               <Mail aria-hidden className="size-4" />
               Get in touch
             </ButtonLink>
