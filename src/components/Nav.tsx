@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Download, Menu, Moon, Sun, X } from 'lucide-react'
+import { Download, Eye, Menu, Moon, Sun, X } from 'lucide-react'
 import { profile } from '../data/profile'
 import { asset } from '../lib/asset'
 import { btnClass } from './ui'
@@ -60,6 +60,10 @@ export default function Nav({ active, dark, onToggleTheme }: NavProps) {
             <Download aria-hidden className="size-4" />
             Resume
           </a>
+          <a href={asset(profile.cvViewPath)} className={`${btnClass('secondary')} hidden !py-2 sm:inline-flex`}>
+            <Eye aria-hidden className="size-4" />
+            View CV
+          </a>
           <button
             type="button"
             className="press rounded-lg border border-line bg-surface p-2 text-muted hover:text-fg lg:hidden"
@@ -86,6 +90,18 @@ export default function Nav({ active, dark, onToggleTheme }: NavProps) {
               <a href={asset(profile.resumePath)} download className={`${btnClass('primary')} w-full`}>
                 <Download aria-hidden className="size-4" />
                 Download resume
+              </a>
+            </li>
+            <li className="pt-2">
+              <a href={asset(profile.cvViewPath)} className={`${btnClass('secondary')} w-full`}>
+                <Eye aria-hidden className="size-4" />
+                View CV
+              </a>
+            </li>
+            <li className="pt-2">
+              <a href={asset(profile.cvDownloadPath)} download className={`${btnClass('secondary')} w-full`}>
+                <Download aria-hidden className="size-4" />
+                Download CV
               </a>
             </li>
           </ul>

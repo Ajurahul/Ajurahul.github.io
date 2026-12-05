@@ -52,7 +52,7 @@ for (const h of ['Experience', 'Projects', 'Skills', 'Education', 'Achievements'
 check('error', /ajurahul02@gmail\.com/.test(homeText), 'home: email visible as plain text')
 check('error', /\+91 ?7904015843/.test(homeText), 'home: phone visible as plain text')
 check('error', /linkedin\.com\/in\//.test(home) && /github\.com\/Ajurahul/.test(home), 'home: LinkedIn and GitHub links')
-check('error', existsSync(join(dist, 'resume/Aju_K_Resume.pdf')), 'resume PDF is published')
+check('error', existsSync(join(dist, 'resume/Aju_K_Resume.docx')), 'resume DOCX is published')
 check('error', existsSync(join(dist, 'sitemap.xml')) && existsSync(join(dist, 'robots.txt')), 'sitemap.xml and robots.txt are published')
 
 const keywords = ['Java 21', 'Spring Boot', 'Microservices', 'REST APIs', 'AWS', 'Terraform', 'Docker', 'CI/CD', 'Jenkins',

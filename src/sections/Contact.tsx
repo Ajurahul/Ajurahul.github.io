@@ -1,4 +1,4 @@
-import { Check, Copy, Download, Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
+import { Check, Copy, Download, Eye, Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
 import { profile } from '../data/profile'
 import { asset } from '../lib/asset'
 import { useCopy } from '../hooks/useCopy'
@@ -29,6 +29,14 @@ export default function Contact() {
           <ButtonLink href={asset(profile.resumePath)} download>
             <Download aria-hidden className="size-4" />
             Download resume
+          </ButtonLink>
+          <ButtonLink href={asset(profile.cvViewPath)}>
+            <Eye aria-hidden className="size-4" />
+            View CV
+          </ButtonLink>
+          <ButtonLink href={asset(profile.cvDownloadPath)} download>
+            <Download aria-hidden className="size-4" />
+            Download CV
           </ButtonLink>
         </div>
         <span role="status" className="sr-only">

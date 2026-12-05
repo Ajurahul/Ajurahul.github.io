@@ -12,8 +12,10 @@ export const profile = {
   site: 'https://ajurahul.github.io/',
   github: 'https://github.com/Ajurahul',
   linkedin: 'https://www.linkedin.com/in/aju-k-ab07b9193',
-  // Replace public/resume/Aju_K_Resume.pdf to update the downloadable resume.
-  resumePath: 'resume/Aju_K_Resume.pdf',
+  // Replace public/resume/Aju_K_Resume.docx to update the downloadable resume.
+  resumePath: 'resume/Aju_K_Resume.docx',
+  cvDownloadPath: 'resume/Aju_K_CV.docx',
+  cvViewPath: 'cv/',
   heroStack: ['Java 21', 'Spring Boot', 'AWS', 'Python', 'Google ADK', 'Microservices'],
   facts: [
     { label: 'Experience', value: '5+ years in backend software engineering (Java, Spring Boot, microservices)' },
