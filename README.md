@@ -26,7 +26,7 @@ All content lives in `src/data/` (the UI never hard-codes it):
 | `skills.ts` | skill groups |
 | `recognition.ts` | awards and certifications |
 
-To update the resume, replace `public/resume/Aju_K_Resume.docx` (keep the file name).
+To update the resume, replace `public/resume/Aju_K_Resume.docx` (keep the file name). The full CV is available at `public/cv/index.html`; its downloadable DOCX is `public/resume/Aju_K_CV.docx`.
 Photos are in `public/images/` (`portrait.webp` is used in the hero and About, `og-image.png` for link previews). Project cards use accessible, code-drawn workflow illustrations. The browser tab icon is `public/favicon.svg`.
 
 ## Deploying to GitHub Pages

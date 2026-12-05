@@ -5,6 +5,7 @@
 ## Pages
 - [Portfolio](https://ajurahul.github.io/): experience, projects, skills, certifications, contact
 - [Resume (DOCX)](https://ajurahul.github.io/resume/Aju_K_Resume.docx): downloadable resume
+- [Curriculum Vitae](https://ajurahul.github.io/cv/): full CV with a DOCX download
 - [LogIQ](https://ajurahul.github.io/projects/logiq/): Datadog incident analysis with Google ADK
 - [SpyderSense](https://ajurahul.github.io/projects/spydersense/): hybrid-search code intelligence for AI agents
 - [CodeSpyder](https://ajurahul.github.io/projects/codespyder/): static analysis and release intelligence
