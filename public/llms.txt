@@ -1,6 +1,6 @@
 # Aju K
 
-> Java Full Stack Developer in Chennai, India, with 6 years building enterprise applications using Java 21, Spring Boot, React, Angular and AWS for Sky UK and Sky Italy (Comcast), plus Agentic AI tools in Python using Google ADK and OpenSearch hybrid search.
+> Java Full Stack Developer in Chennai, India, with six years of experience building enterprise applications using Java 21, Spring Boot, React, Angular and AWS, plus Agentic AI tools in Python using Google ADK and OpenSearch hybrid search.
 
 ## Pages
 - [Portfolio](https://ajurahul.github.io/): experience, projects, skills, certifications, contact
@@ -10,7 +10,7 @@
 - [SpyderSense](https://ajurahul.github.io/projects/spydersense/): hybrid-search code intelligence for AI agents
 - [CodeSpyder](https://ajurahul.github.io/projects/codespyder/): static analysis and release intelligence
 - [Selfcare Split](https://ajurahul.github.io/projects/selfcare-split/): monolith to domain-driven microservices
-- [Prospect](https://ajurahul.github.io/projects/prospect/): Sky UK seller and customer onboarding
+- [Prospect](https://ajurahul.github.io/projects/prospect/): Sky seller and customer onboarding
 
 ## Contact
 - Email: ajurahul02@gmail.com

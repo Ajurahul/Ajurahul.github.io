@@ -172,7 +172,7 @@ export const projects: Project[] = [
     image: 'images/projects/selfcare-split-cover.png',
     imageAlt: 'A monolithic application separates into modular services connected by API paths.',
     name: 'Selfcare Split',
-    org: 'Sky Italy / Comcast',
+    org: 'Sky',
     period: 'January 2025 – Present',
     tagline: 'Microservices transformation',
     categories: ['Software Engineering', 'Cloud & DevOps'],
@@ -220,14 +220,14 @@ export const projects: Project[] = [
     image: 'images/projects/prospect-cover.png',
     imageAlt: 'Self-service and assisted sales routes converge on a secure onboarding platform.',
     name: 'Prospect',
-    org: 'Sky UK / Comcast',
+    org: 'Sky',
     period: 'October 2024 – Present',
     tagline: 'Seller and customer onboarding',
     categories: ['Software Engineering', 'Cloud & DevOps'],
     summary:
       'Backend development and modernization of the platform behind AOL (customer) and AFD (seller-assisted) onboarding journeys.',
     problem:
-      'Sky UK onboards prospects through two journeys, self-service (AOL) and seller-assisted (AFD). Both depend on a legacy backend that needed modernizing and new commercial features.',
+      'Sky onboards prospects through two journeys, self-service (AOL) and seller-assisted (AFD). Both depend on a legacy backend that needed modernizing and new commercial features.',
     approach:
       'Migrate the backend to Java 21, extend promotion and seller-role capabilities, replace username/password login in AFD with Microsoft Authentication and automate infrastructure and delivery.',
     contributions: [

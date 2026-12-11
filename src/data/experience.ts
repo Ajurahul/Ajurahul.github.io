@@ -7,16 +7,16 @@ export const experience: ExperienceEntry[] = [
     period: 'October 2024 – Present',
     location: 'Comcast India Engineering Center, Chennai',
     summary:
-      'Backend engineering within the Sky telecom ecosystem: Java 21 / Spring Boot services, cloud infrastructure automation and AI-assisted engineering tools across Sky UK and Sky Italy initiatives.',
+      'Full-stack delivery for Sky: Java 21 and Spring Boot services, frontend integration, cloud infrastructure automation and AI-assisted engineering tools.',
     highlights: [
-      'Migrated legacy Java 8/11 components to Java 21 and built Spring Boot services for Sky UK and Sky Italy',
-      'Contributed to decomposing a monolithic selfcare application into domain-driven microservices for Sky Italy',
+      'Migrated legacy Java 8/11 components to Java 21 and built Spring Boot services for Sky',
+      'Contributed to decomposing a monolithic selfcare application into domain-driven microservices for Sky',
       'Automated infrastructure with Terraform, delivered through AWS CodePipeline and Jenkins CI/CD, and tested with JUnit 5, WireMock and Tavern',
       'Resolved production issues using AWS logs and alarms, and built internal AI engineering tools in Python',
     ],
     details: [
       {
-        title: 'Prospect – Seller & Customer Onboarding (Sky UK)',
+        title: 'Prospect – Seller & Customer Onboarding',
         period: 'October 2024 – Present',
         text: 'Backend development and modernization of the platform behind AOL (customer) and AFD (seller-assisted) onboarding journeys.',
         bullets: [
@@ -30,7 +30,7 @@ export const experience: ExperienceEntry[] = [
         projectId: 'prospect',
       },
       {
-        title: 'Selfcare Split – Microservices Transformation (Sky Italy)',
+        title: 'Selfcare Split – Microservices Transformation',
         period: 'January 2025 – Present',
         text: 'Decomposition of a large monolithic selfcare application into domain-driven microservices.',
         bullets: [
