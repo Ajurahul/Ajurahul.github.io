@@ -44,11 +44,7 @@ function StackDashboard() {
             <span className="text-accent">"Development Engineer 2"</span>
             {',\n  "company": '}
             <span className="text-accent">"Comcast / Sky"</span>
-            {',\n  "platforms": ['}
-            <span className="text-accent">"Sky UK"</span>
-            {', '}
-            <span className="text-accent">"Sky Italy"</span>
-            {'],\n  "focus": ['}
+            {',\n  "focus": ['}
             <span className="text-accent">"Java 21"</span>
             {', '}
             <span className="text-accent">"Spring Boot"</span>

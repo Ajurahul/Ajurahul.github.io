@@ -17,7 +17,7 @@ export default function Projects() {
     <Section
       id="projects"
       title="Projects"
-      lede="Full-stack delivery for Sky UK and Sky Italy, alongside Agentic AI engineering platforms. Open a project for the problem, approach and my contribution."
+      lede="Full-stack delivery for Sky, alongside Agentic AI engineering platforms. Open a project for the problem, approach and my contribution."
     >
       <div role="group" aria-label="Filter projects by category" className="flex flex-wrap gap-2">
         {(['All', ...categories] as const).map((c) => (

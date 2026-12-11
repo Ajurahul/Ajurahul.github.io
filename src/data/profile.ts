@@ -18,11 +18,11 @@ export const profile = {
   heroStack: ['Java 21', 'Spring Boot', 'React', 'Angular', 'AWS', 'Agentic AI'],
   facts: [
     { label: 'Experience', value: '6 years building full-stack enterprise applications' },
-    { label: 'Platforms', value: 'Sky UK and Sky Italy telecom' },
+    { label: 'Domain', value: 'Telecom and customer onboarding' },
     { label: 'Stack', value: 'Java 21, Spring Boot, React, Angular, AWS, with Python for Agentic AI tooling' },
   ],
   about: [
-    'I am a Java full-stack developer with six years of experience building and modernizing enterprise applications. At Comcast / Sky I work on Java 21 and Spring Boot services for Sky UK and Sky Italy, contribute to React and Angular frontend integrations, and help decompose a large selfcare monolith into domain-oriented microservices.',
+    'I am a Java full-stack developer with six years of experience building and modernizing enterprise applications. I build Java 21 and Spring Boot services, contribute to React and Angular frontend integrations, and help decompose a large selfcare monolith into domain-oriented microservices.',
     'Before that I spent almost four years at Infosys on backend development, application security and legacy modernization, where I resolved vulnerabilities, upgraded Java runtimes and automated deployment checks.',
     'Alongside the day job I build Agentic AI engineering tools in Python: a Datadog-based incident-analysis platform, a static-analysis engine that extracts source-code intelligence, and a hybrid-search service that gives AI agents release-aware code context. I focus on turning engineering data into useful context for people and agents.',
   ],

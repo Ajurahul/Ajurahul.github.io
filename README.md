@@ -26,7 +26,7 @@ All content lives in `src/data/` (the UI never hard-codes it):
 | `skills.ts` | skill groups |
 | `recognition.ts` | awards and certifications |
 
-To update the resume, replace `public/resume/Aju_K_Resume.docx` (keep the file name). The full CV is available at `public/cv/index.html`; its downloadable DOCX is `public/resume/Aju_K_CV.docx`.
+To update the resume, replace `public/resume/Aju_K_Java_Full_Stack_Resume.pdf` (keep the file name). The full CV is available at `public/cv/index.html`; its downloadable DOCX is `public/resume/Aju_K_CV.docx`.
 Photos are in `public/images/` (`portrait.webp` is used in the hero and About, `og-image.png` for link previews). Project cards use accessible, code-drawn workflow illustrations. The browser tab icon is `public/favicon.svg`.
 
 ## Deploying to GitHub Pages
@@ -46,6 +46,6 @@ Project pages are real prerendered paths (`/projects/logiq/`). Old hash links (`
 | `public/robots.txt`, `public/llms.txt` | crawler and AI-tool friendly site summary |
 | `scripts/ats-check.mjs` | build-time checks, also run in CI |
 
-Keep the resume (`public/resume/Aju_K_Resume.docx`) in sync with the site: same job titles, dates and technologies.
+Keep the resume (`public/resume/Aju_K_Java_Full_Stack_Resume.pdf`) in sync with the site: same job titles, dates and technologies.
 
 `_legacy-site/` holds the old Bootstrap site (images, fonts, CSS, JS). It is not used by the build and can be deleted.
