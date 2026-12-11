@@ -1,4 +1,4 @@
-export type Category = 'Backend Engineering' | 'AI Engineering' | 'Cloud & DevOps' | 'Developer Tools'
+export type Category = 'Software Engineering' | 'AI Engineering' | 'Cloud & DevOps'
 
 export interface DiagramNode {
   id: string

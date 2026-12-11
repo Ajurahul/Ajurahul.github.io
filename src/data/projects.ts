@@ -1,6 +1,6 @@
 import type { Category, Project } from './types'
 
-export const categories: Category[] = ['Backend Engineering', 'AI Engineering', 'Cloud & DevOps', 'Developer Tools']
+export const categories: Category[] = ['Software Engineering', 'AI Engineering', 'Cloud & DevOps']
 
 export const projects: Project[] = [
   {
@@ -10,7 +10,7 @@ export const projects: Project[] = [
     imageAlt: 'Telemetry streams converge through an analytical lens on an amber incident signal.',
     org: 'Internal engineering platform',
     tagline: 'Observability and incident analysis',
-    categories: ['AI Engineering', 'Developer Tools'],
+    categories: ['AI Engineering', 'Software Engineering'],
     summary:
       'Retrieves, analyzes and correlates Datadog logs and traces to assist incident investigation and root-cause analysis.',
     problem:
@@ -72,7 +72,7 @@ export const projects: Project[] = [
     imageAlt: 'Keyword and semantic retrieval streams merge into a contextual code intelligence node.',
     org: 'Internal engineering platform',
     tagline: 'AI-powered code intelligence',
-    categories: ['AI Engineering', 'Developer Tools'],
+    categories: ['AI Engineering', 'Software Engineering'],
     summary:
       'Retrieval-based code intelligence built on CodeSpyder’s extracted source-code and release data, serving context to AI agents.',
     problem:
@@ -125,7 +125,7 @@ export const projects: Project[] = [
     imageAlt: 'Source code passes through a scanner and resolves into a connected dependency graph.',
     org: 'Internal engineering platform',
     tagline: 'Automated source code intelligence',
-    categories: ['Developer Tools', 'Backend Engineering'],
+    categories: ['Software Engineering'],
     summary:
       'Python static-analysis platform that analyzes Java source code, JARs and APIs across application repositories.',
     problem:
@@ -175,7 +175,7 @@ export const projects: Project[] = [
     org: 'Sky Italy / Comcast',
     period: 'January 2025 – Present',
     tagline: 'Microservices transformation',
-    categories: ['Backend Engineering', 'Cloud & DevOps'],
+    categories: ['Software Engineering', 'Cloud & DevOps'],
     summary:
       'Decomposition of a large monolithic selfcare application into domain-driven microservices for scalability and cloud-native deployment.',
     problem:
@@ -223,7 +223,7 @@ export const projects: Project[] = [
     org: 'Sky UK / Comcast',
     period: 'October 2024 – Present',
     tagline: 'Seller and customer onboarding',
-    categories: ['Backend Engineering', 'Cloud & DevOps'],
+    categories: ['Software Engineering', 'Cloud & DevOps'],
     summary:
       'Backend development and modernization of the platform behind AOL (customer) and AFD (seller-assisted) onboarding journeys.',
     problem:

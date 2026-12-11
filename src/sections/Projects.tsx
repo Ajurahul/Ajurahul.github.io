@@ -17,7 +17,7 @@ export default function Projects() {
     <Section
       id="projects"
       title="Projects"
-      lede="Backend engineering for Sky UK and Sky Italy, alongside internal platforms for AI-assisted engineering. Open a project for the problem, approach and my contribution."
+      lede="Full-stack delivery for Sky UK and Sky Italy, alongside Agentic AI engineering platforms. Open a project for the problem, approach and my contribution."
     >
       <div role="group" aria-label="Filter projects by category" className="flex flex-wrap gap-2">
         {(['All', ...categories] as const).map((c) => (
@@ -42,14 +42,14 @@ export default function Projects() {
           <li key={p.id} className={wideFirst && i === 0 ? 'md:col-span-2' : ''}>
             <a
               href={projectHref(p.id)}
-              className="group flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface transition-colors hover:border-muted"
+              className="group flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface transition-colors hover:border-accent/60"
             >
               <div className="aspect-[16/8] overflow-hidden bg-base">
                 <img
                   src={asset(p.image)}
                   alt={p.imageAlt}
                   loading="lazy"
-                  className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="size-full object-cover"
                 />
               </div>
               <div className="flex flex-1 flex-col p-6">
