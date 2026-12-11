@@ -46,13 +46,13 @@ interface SectionProps {
 
 export function Section({ id, title, lede, children }: SectionProps) {
   return (
-    <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-16 py-16 sm:py-24">
+    <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-20 py-14 sm:py-20">
       <div className="mx-auto max-w-page px-5 sm:px-8">
         <h2 id={`${id}-title`} className="text-3xl font-semibold tracking-tight sm:text-4xl">
           {title}
         </h2>
         {lede && <p className="mt-3 max-w-2xl text-lg leading-relaxed text-muted">{lede}</p>}
-        <div className="mt-10">{children}</div>
+        <div className="mt-8">{children}</div>
       </div>
     </section>
   )

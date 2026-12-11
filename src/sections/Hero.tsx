@@ -12,7 +12,7 @@ function StackDashboard() {
   const [tab, setTab] = useState<(typeof tabs)[number]>(tabs[0])
   const items = skills.find((g) => g.title === tab)?.items ?? []
   return (
-    <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-[0_20px_60px_-30px_rgb(0_0_0/0.6)]">
+    <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-[0_16px_48px_-32px_rgb(0_0_0/0.45)]">
       <div className="flex items-center gap-2 border-b border-line px-4 py-3">
         <span className="font-mono text-xs text-muted">stack.json</span>
       </div>
@@ -67,7 +67,7 @@ export default function Hero() {
   const steps = [0, 60, 110, 150, 185, 215]
   const delay = (n: number) => ({ animationDelay: `${steps[n]}ms` })
   return (
-    <section id="home" aria-label="Introduction" className="scroll-mt-16 pb-16 pt-16 sm:pb-24 sm:pt-24">
+    <section id="home" aria-label="Introduction" className="scroll-mt-20 pb-14 pt-14 sm:pb-20 sm:pt-20">
       <div className="mx-auto grid max-w-page items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
         <div className="min-w-0">
           <div className="hero-in flex items-center gap-3" style={delay(0)}>
