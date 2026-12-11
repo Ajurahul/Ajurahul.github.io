@@ -3,8 +3,8 @@ import { ArrowUpRight } from 'lucide-react'
 import { additionalSkyWork, categories, projects, smallBuilds } from '../data/projects'
 import type { Category } from '../data/types'
 import { Chip, Section } from '../components/ui'
-import ProjectVisual from '../components/ProjectVisual'
 import { projectHref } from '../lib/routes'
+import { asset } from '../lib/asset'
 
 export default function Projects() {
   const [filter, setFilter] = useState<Category | 'All'>('All')
@@ -42,9 +42,17 @@ export default function Projects() {
           <li key={p.id} className={wideFirst && i === 0 ? 'md:col-span-2' : ''}>
             <a
               href={projectHref(p.id)}
-              className="group flex h-full flex-col rounded-xl border border-line bg-surface p-6 transition-colors hover:border-muted"
+              className="group flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface transition-colors hover:border-muted"
             >
-              <ProjectVisual projectId={p.id} />
+              <div className="aspect-[16/8] overflow-hidden bg-base">
+                <img
+                  src={asset(p.image)}
+                  alt={p.imageAlt}
+                  loading="lazy"
+                  className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                />
+              </div>
+              <div className="flex flex-1 flex-col p-6">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <h3 className="text-xl font-semibold tracking-tight">{p.name}</h3>
@@ -66,6 +74,7 @@ export default function Projects() {
               <span className="mt-5 text-sm font-medium text-accent">
                 Read the case study<span className="sr-only">: {p.name}</span>
               </span>
+              </div>
             </a>
           </li>
         ))}

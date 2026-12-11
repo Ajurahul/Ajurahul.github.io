@@ -6,6 +6,8 @@ export const projects: Project[] = [
   {
     id: 'logiq',
     name: 'LogIQ',
+    image: 'images/projects/logiq-cover.png',
+    imageAlt: 'Telemetry streams converge through an analytical lens on an amber incident signal.',
     org: 'Internal engineering platform',
     tagline: 'Observability and incident analysis',
     categories: ['AI Engineering', 'Developer Tools'],
@@ -66,6 +68,8 @@ export const projects: Project[] = [
   {
     id: 'spydersense',
     name: 'SpyderSense',
+    image: 'images/projects/spydersense-cover.png',
+    imageAlt: 'Keyword and semantic retrieval streams merge into a contextual code intelligence node.',
     org: 'Internal engineering platform',
     tagline: 'AI-powered code intelligence',
     categories: ['AI Engineering', 'Developer Tools'],
@@ -117,6 +121,8 @@ export const projects: Project[] = [
   {
     id: 'codespyder',
     name: 'CodeSpyder',
+    image: 'images/projects/codespyder-cover.png',
+    imageAlt: 'Source code passes through a scanner and resolves into a connected dependency graph.',
     org: 'Internal engineering platform',
     tagline: 'Automated source code intelligence',
     categories: ['Developer Tools', 'Backend Engineering'],
@@ -163,6 +169,8 @@ export const projects: Project[] = [
   },
   {
     id: 'selfcare-split',
+    image: 'images/projects/selfcare-split-cover.png',
+    imageAlt: 'A monolithic application separates into modular services connected by API paths.',
     name: 'Selfcare Split',
     org: 'Sky Italy / Comcast',
     period: 'January 2025 – Present',
@@ -209,6 +217,8 @@ export const projects: Project[] = [
   },
   {
     id: 'prospect',
+    image: 'images/projects/prospect-cover.png',
+    imageAlt: 'Self-service and assisted sales routes converge on a secure onboarding platform.',
     name: 'Prospect',
     org: 'Sky UK / Comcast',
     period: 'October 2024 – Present',

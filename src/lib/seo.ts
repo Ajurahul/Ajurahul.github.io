@@ -14,7 +14,7 @@ export interface PageMeta {
 const site = profile.site.replace(/\/$/, '')
 export const absolute = (path: string): string => `${site}/${path}`
 export const ogImage = absolute('images/og-image.png')
-export const ogImageAlt = 'Aju K – Senior Backend Software Engineer (Java, Spring Boot, Microservices)'
+export const ogImageAlt = 'Aju K – Java Full Stack Developer specializing in Agentic AI'
 
 const trim = (text: string, max: number): string => {
   if (text.length <= max) return text
@@ -29,7 +29,7 @@ const person = {
   url: `${site}/`,
   image: absolute('images/portrait.webp'),
   email: `mailto:${profile.email}`,
-  jobTitle: 'Development Engineer 2',
+  jobTitle: 'Java Full Stack Developer',
   description: profile.tagline,
   worksFor: { '@type': 'Organization', name: 'Comcast', department: 'Sky (Comcast India Engineering Center)' },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Kumaraguru College of Technology' },
@@ -65,16 +65,16 @@ export function metaFor(route: Route): PageMeta {
     return { title: 'Page not found | Aju K', description: 'This page does not exist.', path: '404.html', noindex: true, jsonLd: [] }
   }
   return {
-    title: 'Aju K – Senior Backend Software Engineer | Java, Spring Boot',
+    title: 'Aju K – Java Full Stack Developer | Agentic AI',
     description:
-      'Aju K is a senior backend software engineer in Chennai with 5+ years building Java 21, Spring Boot and AWS microservices for Sky UK and Sky Italy, plus AI tools.',
+      'Aju K is a Java full-stack developer with six years building enterprise apps using Java, Spring Boot, React, Angular and AWS, plus Python-based Agentic AI tools.',
     path: '',
     jsonLd: [
       {
         '@context': 'https://schema.org',
         '@type': 'ProfilePage',
         url: `${site}/`,
-        name: 'Aju K – Senior Backend Software Engineer',
+        name: 'Aju K – Java Full Stack Developer',
         inLanguage: 'en',
         mainEntity: person,
       },

@@ -83,7 +83,7 @@ export default function Experience() {
     <Section
       id="experience"
       title="Experience"
-      lede="From application security and legacy modernization at Infosys to microservices and AI tooling at Comcast / Sky."
+      lede="From application security and modernization at Infosys to full-stack delivery, microservices and Agentic AI tools at Comcast / Sky."
     >
       <div className="mb-10 max-w-2xl" aria-hidden>
         <div className="flex gap-1">

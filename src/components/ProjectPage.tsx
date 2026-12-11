@@ -4,6 +4,7 @@ import type { Project } from '../data/types'
 import ArchitectureDiagram from './ArchitectureDiagram'
 import { Chip } from './ui'
 import { projectHref, sectionHref } from '../lib/routes'
+import { asset } from '../lib/asset'
 
 function Block({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -28,6 +29,11 @@ export default function ProjectPage({ project }: { project: Project }) {
         {project.tagline} · {project.org}
         {project.period ? ` · ${project.period}` : ''}
       </p>
+      <img
+        src={asset(project.image)}
+        alt={project.imageAlt}
+        className="mt-7 aspect-[16/8] w-full rounded-xl border border-line object-cover"
+      />
       <ul className="mt-4 flex flex-wrap gap-2">
         {project.categories.map((c) => (
           <li key={c}>

@@ -1,10 +1,10 @@
 # Aju K
 
-> Senior Backend Software Engineer in Chennai, India. 5+ years building Java 21 and Spring Boot microservices on AWS for Sky UK and Sky Italy (Comcast), plus internal AI engineering tools in Python (Google ADK, OpenSearch hybrid search).
+> Java Full Stack Developer in Chennai, India, with 6 years building enterprise applications using Java 21, Spring Boot, React, Angular and AWS for Sky UK and Sky Italy (Comcast), plus Agentic AI tools in Python using Google ADK and OpenSearch hybrid search.
 
 ## Pages
 - [Portfolio](https://ajurahul.github.io/): experience, projects, skills, certifications, contact
-- [Resume (DOCX)](https://ajurahul.github.io/resume/Aju_K_Resume.docx): downloadable resume
+- [Resume (PDF)](https://ajurahul.github.io/resume/Aju_K_Java_Full_Stack_Resume.pdf): downloadable resume
 - [Curriculum Vitae](https://ajurahul.github.io/cv/): full CV with a DOCX download
 - [LogIQ](https://ajurahul.github.io/projects/logiq/): Datadog incident analysis with Google ADK
 - [SpyderSense](https://ajurahul.github.io/projects/spydersense/): hybrid-search code intelligence for AI agents

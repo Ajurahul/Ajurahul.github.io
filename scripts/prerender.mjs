@@ -36,7 +36,7 @@ function headFor(meta) {
     '<meta name="author" content="Aju K" />',
     `<meta name="robots" content="${meta.noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'}" />`,
     meta.noindex ? '' : `<link rel="canonical" href="${esc(url)}" />`,
-    `<link rel="alternate" type="application/vnd.openxmlformats-officedocument.wordprocessingml.document" href="${base}resume/Aju_K_Resume.docx" title="Aju K – Resume (DOCX)" />`,
+    `<link rel="alternate" type="application/pdf" href="${base}resume/Aju_K_Java_Full_Stack_Resume.pdf" title="Aju K – Java Full Stack Developer Resume (PDF)" />`,
     '<meta property="og:type" content="website" />',
     '<meta property="og:site_name" content="Aju K" />',
     '<meta property="og:locale" content="en_IN" />',

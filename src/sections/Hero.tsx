@@ -53,7 +53,7 @@ function StackDashboard() {
             {', '}
             <span className="text-accent">"Spring Boot"</span>
             {', '}
-            <span className="text-accent">"AI tooling"</span>
+            <span className="text-accent">"Agentic AI"</span>
             {']\n}'}
           </code>
         </pre>
@@ -82,7 +82,7 @@ export default function Hero() {
           </div>
           <h1 className="hero-in mt-6 text-5xl font-semibold tracking-tight sm:text-6xl" style={delay(1)}>
             Hi, I’m {profile.name}.
-            <span className="sr-only"> {profile.headline} specializing in Java, Spring Boot and microservices.</span>
+            <span className="sr-only"> {profile.headline} specializing in Java, Spring Boot, React, Angular and Agentic AI.</span>
           </h1>
           <p className="hero-in mt-4 max-w-xl text-2xl font-medium leading-snug text-fg/90" style={delay(2)}>
             {profile.tagline}

@@ -17,6 +17,8 @@ export interface Diagram {
 export interface Project {
   id: string
   name: string
+  image: string
+  imageAlt: string
   org: string
   period?: string
   tagline: string
